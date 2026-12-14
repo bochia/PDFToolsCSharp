@@ -32,8 +32,11 @@ jobs:
             exit 1
           fi
 
+      - name: Build
+        run: dotnet build PDFTools/PDFTools.csproj --configuration Release -p:GeneratePackageOnBuild=false
+
       - name: Pack
-        run: dotnet pack PDFTools/PDFTools.csproj --configuration Release --output "$GITHUB_WORKSPACE/artifacts"
+        run: dotnet pack PDFTools/PDFTools.csproj --configuration Release --no-build --no-restore --output "$GITHUB_WORKSPACE/artifacts"
 
       - name: NuGet login
         id: login
