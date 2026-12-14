@@ -7,7 +7,7 @@ trigger:
   - DONT_TRIGGER_AUTOMATICALLY
 
 pool:
-  vmImage: ubuntu-latest
+  vmImage: windows-latest
 
 variables:
   buildConfiguration: 'Release'
@@ -23,7 +23,7 @@ steps:
     versioningScheme: 'off'
   displayName: 'Create package'
 
-- task: DotNetCoreCLI@2
+- task: NuGetCommand@2
   inputs:
     command: 'push'
     packagesToPush: '$(Build.ArtifactStagingDirectory)/*.nupkg;!$(Build.ArtifactStagingDirectory)/*.symbols.nupkg'
