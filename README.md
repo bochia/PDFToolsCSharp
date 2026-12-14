@@ -10,12 +10,12 @@ Attempt<IEnumerable<string>> splitAttempt = pdfSplitter.SplitByRanges(inputPdfPa
 
 if (!splitAttempt.Success)
 {
-    Console.WriteLine(splitAttempt1.ErrorMessage);
+    Console.WriteLine(splitAttempt.ErrorMessage);
 }
 ```
 
 ### Output
-![image](https://github.com/user-attachments/assets/3b4e0435-ec5c-4a06-aab4-d87aa0b3bb85)
+![PDF files created by splitting selected page ranges](https://raw.githubusercontent.com/bochia/PDFToolsCSharp/master/README-Images/split-by-ranges.png)
 
 ## Split By Ranges (In Memory)
 ### Code
@@ -45,7 +45,7 @@ if (!splitAttempt.Success)
 ```
 
 ### Output
-![image](https://github.com/user-attachments/assets/70a58081-ff4e-4cc2-a297-902ab57ad5ee)
+![PDF files created by splitting at intervals](https://raw.githubusercontent.com/bochia/PDFToolsCSharp/master/README-Images/split-by-interval.png)
 
 
 ## Split By Interval (In Memory)
@@ -76,7 +76,7 @@ if (!mergeAttempt.Success)
 ```
 
 ### Output
-![image](https://github.com/user-attachments/assets/184774ce-4700-4dc0-977c-dde359cfc890)
+![Merged PDF file](https://raw.githubusercontent.com/bochia/PDFToolsCSharp/master/README-Images/merge.png)
 
 
 ## Merge (In Memory)
